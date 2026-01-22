@@ -1,0 +1,132 @@
+/* THEME: Sky Blue, Black, & Orange */
+:root {
+    --sky-blue-light: #f0f8ff; /* Very light sky blue */
+    --vibrant-orange: #ff6600; /* Energetic orange */
+    --deep-orange: #e65c00;
+    --pure-black: #1a1a1a;
+    --text-gray: #4a4a4a;
+    --white: #ffffff;
+    --sidebar-bg: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--sky-blue-light);
+    color: var(--pure-black);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    width: 260px;
+    background: var(--sidebar-bg);
+    border-right: 2px solid rgba(255, 102, 0, 0.1);
+    height: 100vh;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 20px;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.03);
+    z-index: 100;
+}
+
+.brand-box {
+    margin-bottom: 50px;
+    border-bottom: 2px solid var(--vibrant-orange);
+    padding-bottom: 15px;
+}
+
+.brand-box h2 {
+    color: var(--vibrant-orange);
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-bottom: 10px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--text-gray);
+    font-weight: 600;
+    display: block;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    background: var(--vibrant-orange);
+    color: var(--white);
+    transform: translateX(10px);
+}
+
+/* Main Content Area */
+.main-wrapper {
+    margin-left: 260px;
+    flex: 1;
+    padding: 60px;
+}
+
+h1, h2, h3 {
+    color: var(--vibrant-orange);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+/* Feature Cards */
+.info-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid var(--vibrant-orange);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--vibrant-orange);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar { width: 70px; padding: 20px 10px; }
+    .brand-box, .nav-menu span { display: none; }
+    .main-wrapper { margin-left: 70px; padding: 20px; }
+}
